@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conta Secundária - 3 Jogos por R$ 99,90</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PlayHub Games - 3 Jogos por R$ 99,90">
+  <meta property="og:description" content="Conta secundária com 3 jogos por R$ 99,90. Escolha jogos PS4 e PS5 com entrega rápida.">
+  <meta property="og:image" content="/public/logo-capa-site.png">
+  <meta property="og:image:alt" content="PlayHub Games - Promoções PSN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PlayHub Games - 3 Jogos por R$ 99,90">
+  <meta name="twitter:description" content="Conta secundária com 3 jogos por R$ 99,90. Escolha jogos PS4 e PS5 com entrega rápida.">
+  <meta name="twitter:image" content="/public/logo-capa-site.png">
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '4473753726276779');
+  fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+  <link rel="stylesheet" href="styles.css">
+  <link rel="shortcut icon" href="public/logo-mobile.png" type="image/png">
+  <style>
+    /* Keep cover centered and uncropped, with title/info below the image */
+    /* Prevent fixed navbar from overlapping header image on this page */
+    :root { --promo-navbar-height: 72px; }
+    body { padding-top: var(--promo-navbar-height); }
+    @media (max-width: 900px) { body { padding-top: 56px; } }
+    #gamesGrid .game-card {
+      overflow: hidden;
+      border: 1px solid rgba(34, 211, 238, 0.55) !important;
+      box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.15), 0 10px 24px rgba(2, 6, 23, 0.5);
+    }
+
+      <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=4473753726276779&ev=PageView&noscript=1"
+      /></noscript>
+    #gamesGrid .game-image-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 0;
+      aspect-ratio: auto;
+      padding: 0.75rem;
+      background: #0b1220;
+    }
+
+    #gamesGrid .game-cover-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1080 / 1440;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    #gamesGrid .game-image {
+      width: auto !important;
+      height: auto !important;
+      max-width: 100% !important;
+      max-height: 100% !important;
+      object-fit: contain !important;
+      object-position: top center;
+      margin: 0 auto;
+      background: #ffffff;
+    }
+
+    #gamesGrid .ps4-frame-overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    #gamesGrid .ps5-frame-overlay {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: bottom center;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    #gamesGrid .mascot-front-overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+      z-index: 7;
+    }
+
+    #gamesGrid .game-info {
+      position: static;
+      width: 100%;
+      margin-top: 0.75rem;
+      padding: 0.9rem 0.75rem;
+      background: #111827;
+      border-top: 1px solid #334155;
+    }
+
+    #gamesGrid .game-title {
+      margin-bottom: 0.6rem;
+      text-shadow: none;
+    }
+
+    #gamesGrid .platform-chips-overlay {
+      position: absolute;
+      right: 0.45rem;
+      bottom: 0.45rem;
+      display: flex;
+      gap: 0.35rem;
+      z-index: 5;
+    }
+
+    #gamesGrid .check-icon {
+      z-index: 8;
+    }
+
+    #gamesGrid .platform-chip-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 2.35rem;
+      height: 1.45rem;
+      padding: 0 0.45rem;
+      background: #0a0a0a;
+      color: #ffffff;
+      border: 1px solid rgba(34, 211, 238, 0.95);
+      border-radius: 0;
+      font-size: 0.67rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      box-shadow: 0 2px 8px rgba(2, 6, 23, 0.45);
+      line-height: 1;
+    }
+
+    @media (max-width: 900px) {
+      #gamesGrid .game-image-container {
+        min-height: 0;
+        padding: 0.5rem;
+      }
+
+      #gamesGrid .game-image {
+        width: auto !important;
+        height: auto !important;
+        max-width: 100% !important;
+        max-height: 100% !important;
+        object-fit: contain !important;
+        object-position: top center;
+      }
+
+      #gamesGrid .platform-chip-badge {
+        min-width: 2.2rem;
+        height: 1.35rem;
+        font-size: 0.62rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Mobile Header for small screens -->
+  <div class="mobile-header">
+    <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+
+    <img src="public/logo-mobile.png" alt="PlayHub Logo" class="mobile-logo-image">
+
+    <button class="mobile-cart-btn" onclick="openCartModal()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="9" cy="21" r="1"></circle>
+        <circle cx="20" cy="21" r="1"></circle>
+        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+      </svg>
+      <span class="navbar-cart-badge" id="mobileCartBadge">0</span>
+    </button>
+  </div>
+
+  <header class="header">
+    <img src="public/capa-promocao.jpg" alt="PlayHub Games" class="header-image">
+
+  </header>
+
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M7 11l5-5 5 5"></path>
+          <path d="M12 6v12"></path>
+        </svg>
+        <span>Voltar</span>
+      </a>
+      <a href="https://playhubgames.com.br/" class="navbar-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="2" y1="12" x2="22" y2="12"></line>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+        </svg>
+        <span>Página principal</span>
+      </a>
+      <a href="index.html" class="navbar-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polygon
+            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+          </polygon>
+        </svg>
+        <span>Promoções</span>
+      </a>
+      <a href="https://wa.me/5518997342949" target="_blank" class="navbar-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <span>Fale Conosco</span>
+      </a>
+    </div>
+  </nav>
+
+  <div class="catalog-container">
+    <div class="catalog-header">
+      <h1 class="promo-main-title">3 JOGOS A PARTIR DE R$99,90</h1>
+      <p class="promo-subtitle">CONTAS SECUNDÁRIAS</p>
+
+      <div class="promo-switch-link">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polyline points="12 6 12 12 16 14"></polyline>
+        </svg>
+        <span>Prefere <a href="2por99.html">2 jogos a partir de R$99,90</a>? (Conta Primária)</span>
+      </div>
+
+      <div class="promo-info-box">
+        <div class="info-header">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3.05h16.94a2 2 0 0 0 1.71-3.05L13.71 3.86a2 2 0 0 0-3.42 0z">
+            </path>
+            <line x1="12" y1="9" x2="12" y2="13"></line>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+          <span>COMO FUNCIONA:</span>
+        </div>
+        <ol class="info-steps">
+          <li><strong>Selecione 3 jogos</strong> clicando nas capas abaixo.</li>
+          <li>Após selecionar os games, um botão de <strong>"Enviar Pedido"</strong> aparecerá.</li>
+          <li>Clique no botão para ser redirecionado ao nosso WhatsApp com seu pedido pronto!</li>
+        </ol>
+        <p class="info-guarantee">Aproveite! A vaga é garantida apenas após o envio da mensagem.</p>
+      </div>
+
+      <div class="promo-tools-bar">
+        <div class="promo-search-container">
+          <svg class="promo-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+          <input type="text" id="promoSearchInput" class="promo-search-input" placeholder="Buscar jogos...">
+        </div>
+        <button class="mobile-filter-btn" onclick="togglePromoCategories()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="4" y1="21" x2="4" y2="14"></line>
+            <line x1="4" y1="10" x2="4" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12" y2="3"></line>
+            <line x1="20" y1="21" x2="20" y2="16"></line>
+            <line x1="20" y1="12" x2="20" y2="3"></line>
+            <line x1="1" y1="14" x2="7" y2="14"></line>
+            <line x1="9" y1="8" x2="15" y2="8"></line>
+            <line x1="17" y1="16" x2="23" y2="16"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="promo-categories" id="promoCategories">
+        <div class="mobile-categories-header">
+          <h3>Filtrar por Categoria</h3>
+          <button class="mobile-close-categories" onclick="togglePromoCategories()">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <button class="category-btn active" data-category="all">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" />
+          </svg>
+          Todos
+        </button>
+        <button class="category-btn" data-category="sports">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="1"></circle>
+            <path d="M19.07 4.93l-2.83 2.83"></path>
+            <path d="M4.93 4.93l2.83 2.83"></path>
+          </svg>
+          Esportes & Corrida
+        </button>
+        <button class="category-btn" data-category="lego">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <rect x="3" y="3" width="5" height="5" />
+            <rect x="10" y="3" width="5" height="5" />
+            <rect x="17" y="3" width="4" height="5" />
+            <rect x="3" y="10" width="5" height="5" />
+            <rect x="10" y="10" width="5" height="5" />
+          </svg>
+          LEGO & Infantis
+        </button>
+        <button class="category-btn" data-category="terror">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"></path>
+            <circle cx="9" cy="10" r="1.5"></circle>
+            <circle cx="15" cy="10" r="1.5"></circle>
+            <path d="M9 14h6"></path>
+          </svg>
+          Terror & Suspense
+        </button>
+        <button class="category-btn" data-category="action">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+            </polygon>
+          </svg>
+          Ação & Mundo Aberto
+        </button>
+        <button class="category-btn" data-category="fight">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 9l6-6 6 6"></path>
+            <path d="M6 15l6 6 6-6"></path>
+          </svg>
+          Luta
+        </button>
+        <button class="category-btn" data-category="shooting">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 12l3-3v6l-3-3zm9 0l3-3v6l-3-3zm9 0l3-3v6l-3-3z"></path>
+          </svg>
+          Tiro & Guerra
+        </button>
+        <button class="category-btn" data-category="others">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 6v6l4 2"></path>
+          </svg>
+          Outros
+        </button>
+      </div>
+
+      <p class="selection-counter" id="selectionCounter">Selecionados: 0 de 3</p>
+    </div>
+
+    <div class="games-grid" id="gamesGrid"></div>
+  </div>
+
+  <div id="categoriesOverlay" onclick="togglePromoCategories()"></div>
+  <div id="floatingMessage" class="floating-message">
+    <div class="floating-message-content">
+      <p id="messageText" class="message-text"></p>
+      <div class="floating-buttons-container">
+        <button id="floatingCancelExtraButton" class="floating-cancel-extra-button" style="display: none;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+          Cancelar e continuar
+        </button>
+        <button id="floatingAddExtraButton" class="floating-add-extra-button" style="display: none;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="16"></line>
+            <line x1="8" y1="12" x2="16" y2="12"></line>
+          </svg>
+          Adicionar mais jogo
+        </button>
+        <button id="floatingBuyButton" class="floating-buy-button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+            </path>
+          </svg>
+          Enviar para o WhatsApp
+        </button>
+        <button id="floatingCartButton" class="floating-cart-button" style="display: none;" title="Ver Carrinho">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="promoCartModal" class="modal">
+    <div class="modal-content cart-modal-content">
+      <button class="modal-close" onclick="closePromoCartModal()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <h2 class="cart-modal-title">Jogos Selecionados</h2>
+
+      <div id="promoCartItems" class="cart-items"></div>
+
+      <div id="promoCartEmpty" class="cart-empty" style="display: none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="15" y1="9" x2="9" y2="15"></line>
+          <line x1="9" y1="9" x2="15" y2="15"></line>
+        </svg>
+        <p>Nenhum jogo selecionado</p>
+      </div>
+
+      <div id="promoCartSummary" class="cart-summary" style="display: none;">
+        <div class="cart-summary-row">
+          <span>Total de jogos:</span>
+          <span id="promoCartTotalItems">0</span>
+        </div>
+        <div class="cart-summary-row cart-summary-total">
+          <span>Total:</span>
+          <span id="promoCartTotalPrice">R$ 0,00</span>
+        </div>
+        <button class="cart-checkout-btn" onclick="sendPromoCartToWhatsApp()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+            </path>
+          </svg>
+          Enviar Pedido ao WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!--Comentario-->
+
+  <a href="https://wa.me/5518997342949" target="_blank" class="whatsapp-float" title="Fale conosco no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z">
+      </path>
+    </svg>
+  </a>
+
+  <div id="cartModal" class="modal">
+    <div class="modal-content cart-modal-content">
+      <button class="modal-close" onclick="closeCartModal()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <h2 class="cart-modal-title">Meu Carrinho</h2>
+
+      <div id="cartItems" class="cart-items"></div>
+
+      <div id="cartEmpty" class="cart-empty" style="display: none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <p>Seu carrinho está vazio</p>
+      </div>
+
+      <div id="cartSummary" class="cart-summary" style="display: none;">
+        <div class="cart-summary-row">
+          <span>Total de itens:</span>
+          <span id="cartTotalItems">0</span>
+        </div>
+        <div class="cart-summary-row cart-summary-total">
+          <span>Total:</span>
+          <span id="cartTotalPrice">R$ 0,00</span>
+        </div>
+        <button class="cart-checkout-btn" onclick="checkoutCart()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+            </path>
+          </svg>
+          Finalizar Pedido no WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/cart.js" defer></script>
+  <script src="/promo-3games-new-data.js" defer></script>
+  <script src="/promo-loader.js" defer></script>
+  <script src="/game-modal.js" defer></script>
+  <script src="/catalog.js" defer></script>
+  <script>
+    // Wait for all scripts to load
+    window.addEventListener('load', function () {
+      if (window.loadPromoCatalog) {
+        // Load secondary games (3 for 99)
+        window.loadPromoCatalog('promocoes.json', 'secondary', 3, 'promo3Games');
+      } else {
+        console.error('Failed to load promo loader script');
+      }
+    });
+  </script>
+  <script>
+    // Mobile Menu Toggle
+    window.toggleMobileMenu = function () {
+      const navbar = document.querySelector('.navbar');
+      if (navbar) {
+        navbar.classList.toggle('active');
+        // Optional: Prevent body scroll if needed
+      }
+    }
+
+    // Sync Mobile Badge with Desktop Badge
+    document.addEventListener('DOMContentLoaded', () => {
+      const desktopBadge = document.getElementById('cartBadge');
+      const mobileBadge = document.getElementById('mobileCartBadge');
+
+      if (desktopBadge && mobileBadge) {
+        // Initial Sync
+        mobileBadge.textContent = desktopBadge.textContent || '0';
+        mobileBadge.style.display = desktopBadge.textContent !== '0' ? 'flex' : 'none';
+
+        // Observe changes
+        const observer = new MutationObserver((mutations) => {
+          mobileBadge.textContent = desktopBadge.textContent || '0';
+          mobileBadge.style.display = desktopBadge.textContent !== '0' ? 'flex' : 'none';
+        });
+
+        observer.observe(desktopBadge, { characterData: true, childList: true, subtree: true });
+      }
+    });
+
+    // Filter Toggle Logic
+    window.togglePromoCategories = function () {
+      const categories = document.getElementById('promoCategories');
+      const overlay = document.getElementById('categoriesOverlay');
+      if (categories) {
+        categories.classList.toggle('active');
+      }
+      if (overlay) {
+        if (categories && categories.classList.contains('active')) {
+          overlay.classList.add('active');
+          document.body.style.overflow = 'hidden';
+        } else {
+          overlay.classList.remove('active');
+          document.body.style.overflow = 'auto';
+        }
+      }
+    };
+
+    // Close categories when clicking a button on mobile
+    document.addEventListener('DOMContentLoaded', () => {
+      const categoryButtons = document.querySelectorAll('.category-btn');
+      const categoriesDrawer = document.getElementById('promoCategories');
+
+      categoryButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (window.innerWidth <= 900 && categoriesDrawer && categoriesDrawer.classList.contains('active')) {
+            togglePromoCategories();
+          }
+        });
+      });
+    });
+
+    function openCartModal() {
+      const modal = document.getElementById('cartModal');
+      modal.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCartModal() {
+      const modal = document.getElementById('cartModal');
+      modal.style.display = 'none';
+      document.body.style.overflow = 'auto';
+    }
+
+    document.getElementById('cartModal').addEventListener('click', function (e) {
+      if (e.target === this) closeCartModal();
+    });
+  </script>
+</body>
+
+</html>

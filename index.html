@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlayHub Games | PROMOÇÕES TEMPORÁRIAS</title>
+  <meta name="description" content="Acesso rápido às páginas de promoção da PlayHub Games.">
+  <meta name="theme-color" content="#0f172a">
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '4473753726276779');
+  fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #020617;
+      --bg-soft: #0b1220;
+      --card: rgba(15, 23, 42, 0.88);
+      --card-border: rgba(148, 163, 184, 0.16);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #22d3ee;
+      --accent-strong: #38bdf8;
+      --shadow: 0 20px 45px rgba(2, 6, 23, 0.38);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(34, 211, 238, 0.14), transparent 28%),
+        radial-gradient(circle at 85% 20%, rgba(59, 130, 246, 0.12), transparent 24%),
+        radial-gradient(circle at bottom right, rgba(6, 182, 212, 0.1), transparent 30%),
+        linear-gradient(180deg, #020617 0%, #0f172a 100%);
+      display: grid;
+      place-items: center;
+      padding: 28px 18px;
+    }
+
+    .shell {
+      width: min(1060px, 100%);
+    }
+
+    .back-link {
+      position: fixed;
+      top: 18px;
+      left: 18px;
+      z-index: 30;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.7rem 1rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      background: rgba(2, 6, 23, 0.72);
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 700;
+      box-shadow: 0 12px 30px rgba(2, 6, 23, 0.35);
+      backdrop-filter: blur(12px);
+      transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+    }
+
+    .back-link svg {
+      width: 18px;
+      height: 18px;
+      flex: none;
+    }
+
+    .back-link:hover,
+    .back-link:focus-visible {
+      transform: translateY(-1px);
+      border-color: rgba(34, 211, 238, 0.35);
+      background: rgba(15, 23, 42, 0.9);
+      outline: none;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(34, 211, 238, 0.22);
+      background: rgba(8, 15, 31, 0.65);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      line-height: 1.05;
+      letter-spacing: -0.04em;
+      font-family: Outfit, Inter, sans-serif;
+    }
+
+    .subtitle {
+      margin: 14px auto 0;
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .grid .card {
+      background:
+        linear-gradient(180deg, rgba(18, 32, 58, 0.98), rgba(10, 20, 40, 0.96)),
+        linear-gradient(135deg, rgba(34, 211, 238, 0.12), transparent 45%);
+      border-color: rgba(56, 189, 248, 0.35);
+      box-shadow:
+        0 22px 50px rgba(2, 6, 23, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05),
+        0 0 0 1px rgba(34, 211, 238, 0.06);
+    }
+
+    .grid .card:nth-child(3) {
+      grid-column: 1 / -1;
+      background:
+        linear-gradient(180deg, rgba(52, 28, 12, 0.98), rgba(22, 14, 8, 0.98)),
+        linear-gradient(135deg, rgba(251, 146, 60, 0.18), transparent 42%);
+      border-color: rgba(251, 146, 60, 0.55);
+      box-shadow:
+        0 24px 58px rgba(2, 6, 23, 0.56),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06),
+        0 0 0 1px rgba(251, 146, 60, 0.08);
+    }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 182px;
+      padding: 22px;
+      border-radius: 22px;
+      border: 1px solid var(--card-border);
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(2, 6, 23, 0.9));
+      box-shadow: var(--shadow);
+      text-decoration: none;
+      color: inherit;
+      transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+      backdrop-filter: blur(12px);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: auto -18% -38% auto;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(34, 211, 238, 0.2), transparent 68%);
+      pointer-events: none;
+    }
+
+    .grid .card:nth-child(1)::before,
+    .grid .card:nth-child(2)::before {
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.35), transparent 68%);
+    }
+
+    .grid .card:nth-child(3)::before {
+      background: radial-gradient(circle, rgba(251, 146, 60, 0.38), transparent 68%);
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.03), transparent 42%);
+      pointer-events: none;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(34, 211, 238, 0.6);
+      box-shadow:
+        0 28px 64px rgba(2, 6, 23, 0.58),
+        0 0 0 1px rgba(34, 211, 238, 0.2);
+    }
+
+    .card:focus-visible {
+      outline: 2px solid rgba(34, 211, 238, 0.9);
+      outline-offset: 3px;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 1.25rem;
+      line-height: 1.2;
+      font-family: Outfit, Inter, sans-serif;
+      color: #f8fafc;
+    }
+
+    .card p {
+      margin: 8px 0 0;
+      color: #cbd5e1;
+      line-height: 1.55;
+      max-width: 32ch;
+    }
+
+    .tag {
+      display: inline-flex;
+      width: fit-content;
+      margin-top: 14px;
+      padding: 7px 11px;
+      border-radius: 999px;
+      background: rgba(34, 211, 238, 0.22);
+      color: #f0fdff;
+      border: 1px solid rgba(34, 211, 238, 0.4);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .meta {
+      display: inline-flex;
+      width: fit-content;
+      margin-bottom: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f8fafc;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .price-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 94px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(34, 211, 238, 0.95), rgba(14, 165, 233, 0.9));
+      border: 1px solid rgba(125, 211, 252, 0.7);
+      color: #00111a;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      box-shadow: 0 10px 22px rgba(14, 165, 233, 0.28);
+    }
+
+    .grid .card:nth-child(3) .price-pill {
+      background: linear-gradient(135deg, rgba(251, 146, 60, 0.98), rgba(249, 115, 22, 0.92));
+      border-color: rgba(253, 186, 116, 0.8);
+      color: #1f1206;
+      box-shadow: 0 10px 22px rgba(249, 115, 22, 0.3);
+    }
+
+    .primary .price-pill {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+
+    .accent-line {
+      width: 54px;
+      height: 4px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-strong));
+    }
+
+    .footer {
+      margin-top: 18px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 720px) {
+      .back-link {
+        top: 14px;
+        left: 14px;
+        padding: 0.65rem 0.9rem;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .grid .card:nth-child(3) {
+        grid-column: auto;
+      }
+
+      .card {
+        min-height: 168px;
+      }
+
+      .card-top {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=4473753726276779&ev=PageView&noscript=1"
+  /></noscript>
+  <a class="back-link" href="https://playhubgames.com.br/" aria-label="Voltar para o site principal">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M15 18l-6-6 6-6"></path>
+    </svg>
+    <span>Voltar</span>
+  </a>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow">PlayHub Games</div>
+      <h1>PROMOÇÕES TEMPORÁRIAS</h1>
+      <p class="subtitle">As melhores ofertas em um só lugar!</p>
+    </section>
+
+    <section class="grid" aria-label="Atalhos principais">
+      <a class="card" href="3por99.html">
+        <div>
+          <div class="meta">Promoção em destaque</div>
+          <h2>3 Por R$99,90 - Secundária 🔥</h2>
+          <p>Veja a seleção especial da campanha 3 por 99,90 - Contas Secundárias.</p>
+        </div>
+        <div class="card-top">
+          <span class="price-pill">Escolher jogos</span>
+        </div>
+      </a>
+
+      <a class="card" href="2por99.html">
+        <div>
+          <div class="meta">Promoção em destaque</div>
+          <h2>2 Por R$99,90 - Primária 💎</h2>
+          <p>Acesse a página com a promoção de 2 por 99,90 - Contas Primárias.</p>
+        </div>
+        <div class="card-top">
+          <span class="price-pill">Escolher jogos</span>
+        </div>
+      </a>
+
+      <a class="card" href="promocoes-semana.html">
+        <div>
+          <div class="meta">Atualizado semanalmente</div>
+          <h2>Oferta Semanal 93% OFF ⏳</h2>
+          <p>Confira as promoções da semana e ofertas em destaque com até 93% OFF.</p>
+        </div>
+        <div class="card-top">
+          <span class="price-pill">Ver ofertas</span>
+        </div>
+      </a>
+    </section>
+
+    <div class="footer">Seleção rápida para navegação direta entre as páginas do site.</div>
+  </main>
+</body>
+
+</html>
